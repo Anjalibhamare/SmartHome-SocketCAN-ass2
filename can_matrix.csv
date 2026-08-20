@@ -1,0 +1,10 @@
+CAN_ID,Transmitter,Receiver,Signal,Type,Period_ms,Data_Length
+0x100,Sensor ECU,Controller ECU,Door Status,Periodic,500,1
+0x101,Sensor ECU,Controller ECU,Motion Status,Periodic,500,1
+0x102,Sensor ECU,Controller ECU,Energy,Periodic,1000,2
+0x103,Sensor ECU,Controller ECU,Ambient Light,Periodic,1000,2
+0x200,Controller ECU,Actuator ECU,Light Command,Event,0,1
+0x201,Controller ECU,Actuator ECU,Alarm Command,Event,0,1
+0x202,Controller ECU,Actuator ECU,Door Lock Command,Event,0,1
+0x300,Diagnostic ECU,Controller ECU,Fault Status,Event,0,2
+0x301,Controller ECU,Diagnostic ECU,System Status,Periodic,1000,1

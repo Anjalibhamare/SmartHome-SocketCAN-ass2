@@ -1,0 +1,7 @@
+Test_ID,Test,Expected_Result,Actual_Result,Status
+T01,Normal Operation,All ECUs communicate,System operated normally,PASS
+T02,Missing Sensor Message,Sensor timeout detected,Sensor ECU Timeout detected,PASS
+T03,Sensor Fault,Invalid value detected,Invalid Energy Value detected,PASS
+T04,Sensor ECU Recovery,Communication resumes,Sensor communication resumed,PASS
+T05,End-to-End Operation,Sensor to Controller to Actuator,System commands executed,PASS
+
